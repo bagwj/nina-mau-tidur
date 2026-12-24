@@ -51,7 +51,7 @@
   .b-main   { --baju:#ef6f4e; --bahu:#ef6f4e; --lengan:var(--kulit); --celana:var(--kulit); --pendek:#3f62b5; --kaki:#ffd36b; }
   .b-mandi  { --baju:var(--kulit); --bahu:var(--kulit); --lengan:var(--kulit); --celana:var(--kulit); --pendek:var(--kulit); --kaki:var(--kulit); }
   .b-dalam  { --baju:#fff8ec; --bahu:#fff8ec; --lengan:var(--kulit); --celana:var(--kulit); --pendek:#fff8ec; --kaki:var(--kulit); }
-  .k-baju   { --baju:var(--piyama); --bahu:var(--piyama); --lengan:var(--piyama); }
+  .k-baju   { --baju:var(--piyama); --bahu:#7399e8; --lengan:#7399e8; }
   .k-celana { --celana:var(--piyama); --pendek:var(--piyama); }
   .k-kaki   { --kaki:var(--lampu); }
   .motif, .lumpur { display:none; } .k-baju .motif-baju, .k-celana .motif-celana, .b-main .lumpur { display:inline; }
@@ -116,7 +116,8 @@
     <path id="p-badan" d="M-60-14C-96-2-108 60-112 188Q0 214 112 188C108 60 96-2 60-14Z"/>
     <path id="p-kaki" d="M-90 168H90L86 338H12L0 236-12 338H-86Z"/>
     <path id="sabit" d="M8-34C-18-34-34-14-34 6S-14 40 8 36C26 32 36 18 36 6 24 18 4 14-2-2-8-16-2-28 8-34Z"/>
-    <path id="p-telapak" d="M-26 28C-36 4-34-30-28-46-24-56-14-54-13-44-10-58 3-58 4-44 8-54 19-50 19-38L22-14C30-22 40-14 34-4L22 20C12 40-16 44-26 28Z"/>
+    <!-- Tangan kiri menengadah: telapaknya menghadap wajah Nina, jadi yang terlihat punggung tangan dengan jempol di sisi luar. -->
+    <g id="p-tangan" stroke="currentColor" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="14" d="M-18 0V-32M-5 0V-40M8 0V-36M20 2V-24M-20 18-35-10"/><path stroke-width="12" d="M-19 2H20V20Q18 30 8 32H-6Q-18 28-19 18Z"/></g>
     <path id="bintang" d="M0-30 9-11 30-8 15 7 19 28 0 18-19 28-15 7-30-8-9-11Z"/>
     <g id="motif-b" fill="#fff3dc" opacity=".85"><use href="#sabit" transform="translate(-52 52) scale(.36)"/><use href="#sabit" transform="translate(46 100) scale(.36)"/><use href="#bintang" transform="translate(38 28) scale(.42)"/><use href="#bintang" transform="translate(-30 124) scale(.42)"/><circle cx="-70" cy="160" r="5"/><circle cx="76" cy="164" r="5"/></g>
     <g id="motif-c" fill="#fff3dc" opacity=".85"><use href="#bintang" transform="translate(-52 226) scale(.38)"/><use href="#sabit" transform="translate(48 252) scale(.32)"/><circle cx="-44" cy="296" r="5"/><circle cx="58" cy="306" r="5"/></g>
@@ -130,7 +131,7 @@
     <g id="i-susu"><path fill="currentColor" d="M-26-36H26L19 36H-19Z"/><path fill="#fff" d="M-18-14H18L13 29H-13Z"/></g>
     <path id="i-gigi" fill="currentColor" d="M-24-30C-12-38-6-28 0-28S12-38 24-30C37-19 28 4 23 15 18 37 8 38 6 19 4 8-4 8-6 19-8 38-18 37-23 15-28 4-37-19-24-30Z"/>
     <path id="i-baca" fill="currentColor" d="M-3-18C-14-28-30-28-41-22V24C-30 18-14 18-3 28ZM3-18C14-28 30-28 41-22V24C30 18 14 18 3 28Z"/>
-    <g id="i-doa" fill="currentColor"><use href="#p-telapak" transform="translate(-21 5) scale(.62 .72)"/><use href="#p-telapak" transform="translate(21 5) scale(-.62 .72)"/></g>
+    <g id="i-doa"><use href="#p-tangan" transform="translate(-19 5) rotate(-10) scale(.62 .8)"/><use href="#p-tangan" transform="translate(19 5) rotate(10) scale(-.62 .8)"/></g>
     <use id="i-tidur" href="#sabit" fill="currentColor"/>
 
     <!-- Makanan -->
@@ -193,7 +194,7 @@
     <g class="alas m-baca" transform="translate(0 185)"><rect x="-252" y="-144" width="504" height="288" rx="20" fill="#3f62b5"/><rect x="-240" y="-135" width="480" height="270" rx="12" fill="#fff8e6"/><g id="halaman"></g><path fill="#1d2148" opacity=".12" d="M-14-135H14V135H-14Z"/><g id="lembar" style="visibility:hidden"><path fill="#fff8e6" d="M0-135H228Q240-135 240-123V123Q240 135 228 135H0Z"/><path class="g" stroke="#d8cdb4" stroke-width="7" d="M40-60H200M40-20H200M40 20H200M40 60H150"/></g></g>
   </g>
 
-  <g id="lengan"><g id="lengan-isi"><g><path class="g" stroke="var(--lengan)" stroke-width="46"/><g><circle class="kepal" r="26" fill="var(--kulit)"/><g class="telapak"><use href="#p-telapak" fill="var(--kulit)"/><path class="g" stroke="#a5663f" stroke-width="4" d="M-13-42V-16M4-42V-16M-18 6Q2 0 14 12"/></g></g><circle r="31" fill="var(--bahu)"/></g><g><path class="g" stroke="var(--lengan)" stroke-width="46"/><g><circle class="kepal" r="26" fill="var(--kulit)"/><g class="telapak" transform="scale(-1 1)"><use href="#p-telapak" fill="var(--kulit)"/><path class="g" stroke="#a5663f" stroke-width="4" d="M-13-42V-16M4-42V-16M-18 6Q2 0 14 12"/></g></g><circle r="31" fill="var(--bahu)"/></g></g></g>
+  <g id="lengan"><g id="lengan-isi"><g><path class="g" stroke="var(--lengan)" stroke-width="46"/><circle r="31" fill="var(--bahu)"/><g><circle class="kepal" r="26" fill="var(--kulit)"/><g class="telapak"><g transform="rotate(-10) scale(1.2)"><path class="g" stroke="#fff3dc" stroke-width="13" d="M-15 42H16"/><use href="#p-tangan" color="var(--kulit)"/><path class="g" stroke="#a5663f" stroke-width="3" d="M-11.5-26V-4M1.5-30V-4M14-20V-2"/><g fill="#f6d3b8"><ellipse cx="-18" cy="-33" rx="4" ry="4.6"/><ellipse cx="-5" cy="-41" rx="4" ry="4.6"/><ellipse cx="8" cy="-37" rx="4" ry="4.6"/><ellipse cx="20" cy="-25" rx="3.6" ry="4.2"/><ellipse cx="-35" cy="-11" rx="4" ry="4.6" transform="rotate(-28 -35 -11)"/></g></g></g></g></g><g><path class="g" stroke="var(--lengan)" stroke-width="46"/><circle r="31" fill="var(--bahu)"/><g><circle class="kepal" r="26" fill="var(--kulit)"/><g class="telapak" transform="scale(-1 1)"><g transform="rotate(-10) scale(1.2)"><path class="g" stroke="#fff3dc" stroke-width="13" d="M-15 42H16"/><use href="#p-tangan" color="var(--kulit)"/><path class="g" stroke="#a5663f" stroke-width="3" d="M-11.5-26V-4M1.5-30V-4M14-20V-2"/><g fill="#f6d3b8"><ellipse cx="-18" cy="-33" rx="4" ry="4.6"/><ellipse cx="-5" cy="-41" rx="4" ry="4.6"/><ellipse cx="8" cy="-37" rx="4" ry="4.6"/><ellipse cx="20" cy="-25" rx="3.6" ry="4.2"/><ellipse cx="-35" cy="-11" rx="4" ry="4.6" transform="rotate(-28 -35 -11)"/></g></g></g></g></g></g></g>
 
   <g id="lapis"></g><g id="alat"></g>
   <g id="gelap" pointer-events="none"><use href="#penuh" fill="#0f1236"/></g>
@@ -225,7 +226,7 @@ const HALAMAN = [   // [kalimat, gambar], halaman pertama adalah sampul dalam
   ['Semua sudah tidur. Nina juga mau tidur.', '<path fill="#1d2355" d="M-225-120H225V120H-225Z"/><use href="#sabit" fill="#ffe59a" transform="translate(-140 -56) scale(1.2)"/><g fill="#fff3dc"><use href="#bintang" transform="translate(130 -70) scale(.6)"/><use href="#bintang" transform="translate(180 -20) scale(.5)"/><use href="#bintang" transform="translate(-60 -86) scale(.5)"/></g><path fill="#8c4f3d" d="M-70 0H90V120H-70Z"/><path fill="#5a2f3a" d="M-96 6 10-76 116 6Z"/><path fill="#2b2f66" d="M-46 28H-10V64H-46ZM34 28H70V64H34Z"/><path fill="#5a2f3a" d="M-8 76H28V120H-8Z"/><path fill="#33573f" d="M-225 120V96Q-150 84-70 104V120ZM225 120V92Q150 84 90 104V120Z"/>'],
 ];
 const PIYAMA = 'k-baju k-celana k-kaki';
-// nina: letak dan ukuran. tangan: letak tangan kiri, yang kanan dicerminkan. isi: sasaran [x, y, nama gambar, kata].
+// nina: letak dan ukuran. tangan: letak tangan kiri [x, y, siku ke bawah dan ke luar], yang kanan dicerminkan. isi: sasaran [x, y, nama gambar, kata].
 const LANGKAH = [
   { nama:'mandi', sebut:'Mandi', ruang:'mandi', dinding:'#7cc6c3', langit:'#f2916b', baju:'b-mandi', nina:[0, 30], tangan:[-215, 95], ajak:'Nina kotor. Ayo mandi! Gosok lumpurnya.', usai:'Segar! Nina sudah bersih.',
     isi:[[-94, -38], [72, -160], [66, -20], [-205, 112], [200, 108]], gambar:() => '<g><use href="#lumpur"/></g>', alat:['spons', 300, -80],
@@ -246,7 +247,7 @@ const LANGKAH = [
     tekan:(x, y) => gosok(x, y, 90), geser:gosok },
   { nama:'baca', sebut:'Baca buku', ruang:'kamar', dinding:'#7a6fb8', langit:'#3d3f86', baju:PIYAMA, nina:[0, -30], tangan:[-240, 225], selimut:110, ajak:'Waktunya baca buku. Sentuh bukunya, yuk.', usai:HALAMAN.at(-1)[0],
     isi:[[150, 200]], siap() { halaman = 0; boleh = 0; $('#halaman').innerHTML = HALAMAN[0][1]; }, tekan() { balik(); return true; } },
-  { nama:'doa', sebut:'Baca doa', ruang:'kamar', dinding:'#5d59a0', langit:'#2b3070', baju:PIYAMA, nina:[0, -30], tangan:[-104, 158], selimut:110, ajak:'Sebelum tidur, baca doa dulu. Sentuh tangan Nina.', usai:'Doanya sudah. Sekarang waktunya tidur.',
+  { nama:'doa', sebut:'Baca doa', ruang:'kamar', dinding:'#5d59a0', langit:'#2b3070', baju:PIYAMA, nina:[0, -30], tangan:[-104, 150], selimut:86, ajak:'Sebelum tidur, baca doa dulu. Sentuh tangan Nina.', usai:'Doanya sudah. Sekarang waktunya tidur.',
     isi:[[0, 130]], tekan() { berdoa(); return true; } },
   { nama:'tidur', sebut:'Tidur', ruang:'kamar', dinding:'#4b4a8c', langit:'#1d2355', baju:PIYAMA, nina:[0, -30], tangan:[-118, 170], belakang:true, selimut:330, ajak:'Nina mengantuk. Tarik selimutnya, ya.',
     isi:[[0, 320, 'selimut'], [367, 0, 'lampu']], tekan(x, y) { const s = dekat(x, y, 1e4); if (s) tidurkan(s); return true; } },
@@ -263,7 +264,7 @@ const TERAKHIR = LANGKAH.length - 1, KUNCI = 'nina-tidur';   // semua game bagwj
 let ke = -1, L = JUDUL, sasaran = [], sibuk = false, tamat = false, bisik = false, terakhir = 0, jeda = 9000, halaman = 0, boleh = 0;
 const jari = new Map(), gelas = { y:150, isi:1, teguk:0 }, tangan = [[-140, 165], [140, 165]];
 let tujuTangan = [[-140, 165], [140, 165]];
-const cermin = ([x, y]) => [[x, y], [-x, y]];
+const cermin = ([x, y, siku = 0]) => [[x, y, siku], [-x, y, siku]];
 // Setelah Nina tidur, game terkunci sampai jam 4 pagi berikutnya.
 const pagi = kini => { const d = new Date(kini); d.setHours(4, 0, 0, 0); if (d <= kini) d.setDate(d.getDate() + 1); return +d; };
 const simpan = nilai => { try { nilai ? localStorage.setItem(KUNCI, nilai) : localStorage.removeItem(KUNCI); } catch {} };   // penyimpanan diblokir: game tetap jalan, hanya tidak terkunci
@@ -394,7 +395,7 @@ async function balik() {
   ucap(teks); boleh = performance.now() + 1600; diam(9000);
 }
 async function berdoa() {   // sekali sentuh, lalu doanya dibacakan pelan dengan jeda untuk ditirukan
-  sibuk = true; diam(1e9); sasaran[0].saat = true; lengan.classList.add('doa'); tujuTangan = cermin([-30, 82]); await tunda(700); nina.classList.add('pejam');
+  sibuk = true; diam(1e9); sasaran[0].saat = true; lengan.classList.add('doa'); tujuTangan = cermin([-34, 80, 125]); await tunda(700); nina.classList.add('pejam');
   for (const [i, baris] of DOA.entries()) {
     const b = buat(`<use href="#bintang" fill="#ffe59a" transform="translate(${[-190, 190, 0][i]} ${[-300, -300, -420][i]}) scale(1.3)"/>`, lapis); gerak(b, [{ opacity:0 }, { opacity:1 }], 1200); denting([0, 4, 7][i] + 5);
     await bilang(baris); await tunda(1500);
@@ -410,13 +411,13 @@ async function tidurkan(s) {
 
 /* ---------- Gerak ---------- */
 function gambarLengan() {
-  tangan.forEach(([x, y], i) => { const a = i ? 1 : -1, g = $('#lengan-isi').children[i], sx = 84 * a, sy = 40; g.children[0].setAttribute('d', `M${sx} ${sy}Q${(sx + x) / 2 + 34 * a} ${(sy + y) / 2 + 16} ${x} ${y}`); g.children[1].setAttribute('transform', `translate(${x} ${y})`); g.children[2].setAttribute('transform', `translate(${sx} ${sy - 4})`); });
+  tangan.forEach(([x, y, siku], i) => { const a = i ? 1 : -1, g = $('#lengan-isi').children[i], sx = 84 * a, sy = 40; g.children[0].setAttribute('d', `M${sx} ${sy}Q${(sx + x) / 2 + (34 + siku * .5) * a} ${(sy + y) / 2 + 16 + siku} ${x} ${y}`); g.children[1].setAttribute('transform', `translate(${sx} ${sy - 4})`); g.children[2].setAttribute('transform', `translate(${x} ${y})`); });
 }
 let lalu = 0, tegukLalu = 0;
 function bingkai(kini) {
   if (tamat) return; requestAnimationFrame(bingkai); const dt = Math.min(.05, (kini - lalu) / 1000); lalu = kini;
-  if (L.nama === 'susu') minum(dt, kini); if (ke < 0 && !tenang) tujuTangan[1] = [158 + 26 * Math.sin(kini / 190), -62];
-  let geser = false; tangan.forEach((t, i) => [0, 1].forEach(n => { const d = tujuTangan[i][n] - t[n]; if (Math.abs(d) > .3) { t[n] += d * Math.min(1, dt * 9); geser = true; } })); if (geser) gambarLengan();
+  if (L.nama === 'susu') minum(dt, kini); if (ke < 0 && !tenang) tujuTangan[1] = [158 + 26 * Math.sin(kini / 190), -62, 0];
+  let geser = false; tangan.forEach((t, i) => [0, 1, 2].forEach(n => { const d = tujuTangan[i][n] - t[n]; if (Math.abs(d) > .3) { t[n] += d * Math.min(1, dt * 9); geser = true; } })); if (geser) gambarLengan();
   // Lama tidak disentuh: tangan menunjuk sasaran berikutnya. Jeda digandakan supaya tidak cerewet.
   if (!sibuk && ke >= 0 && kini - terakhir > jeda) { const s = sasaran.find(s => !s.saat); if (!s) return; const j = jeda; diam(j * 1.7); ucap(L.ajak); pindah($('#tunjuk'), s.x, s.y); $('#tunjuk').classList.add('ada'); }
 }
